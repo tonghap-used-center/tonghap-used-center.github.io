@@ -3,10 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>통합중고센터 에버코리아 | 카페폐업 식당폐업 중고가전매입</title>
+
 <meta name="description" content="통합중고센터 에버코리아 공식 안내. 카페폐업 커피장비, 식당폐업 중고주방기기, 중고가전매입의 품목별 확인사항과 무료 사진견적을 안내합니다.">
+
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#182c43">
+
 <link rel="canonical" href="https://tonghap-used-center.github.io/">
 
 <meta property="og:type" content="website">
@@ -15,12 +19,12 @@
 <meta property="og:title" content="통합중고센터 에버코리아">
 <meta property="og:description" content="카페폐업·식당폐업·중고가전매입 품목 안내와 무료 사진견적">
 <meta property="og:url" content="https://tonghap-used-center.github.io/">
-<meta property="og:image" content="https://tonghap-used-center.github.io/file_000000007bb4820bbb8f2d389e91eb49.png">
+<meta property="og:image" content="https://tonghap-used-center.github.io/file_00000000b82c8209b7e3cf5774403212.png">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="통합중고센터 에버코리아">
 <meta name="twitter:description" content="카페장비·주방기기·중고가전 전문 매입 및 무료견적 안내">
-<meta name="twitter:image" content="https://tonghap-used-center.github.io/file_000000007bb4820bbb8f2d389e91eb49.png">
+<meta name="twitter:image" content="https://tonghap-used-center.github.io/file_00000000b82c8209b7e3cf5774403212.png">
 
 <script type="application/ld+json">
 {
@@ -75,6 +79,7 @@
 </script>
 
 <style>
+
 :root{
   --ivory:#f5f1e8;
   --paper:#fffdf8;
@@ -142,52 +147,98 @@ main{
   padding:18px 0 40px;
 }
 
-/* 메인 홈페이지 */
+/* 상단 공식 브랜드 */
+
+.top-brand{
+  max-width:650px;
+  margin:0 auto 12px;
+  padding:18px 10px;
+  background:var(--navy);
+  border-bottom:2px solid var(--gold);
+  border-radius:12px 12px 0 0;
+  color:#fff;
+  text-align:center;
+}
+
+.top-brand span{
+  display:block;
+  font-size:clamp(22px,6vw,30px);
+  font-weight:900;
+  letter-spacing:-1px;
+  line-height:1.4;
+}
+
+/* 신규 메인 이미지 디자인 */
 
 .hero{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
   max-width:650px;
   margin:0 auto;
-  padding:6px;
-  background:var(--paper);
+  background:var(--navy-dark);
   border:1px solid var(--gold);
-  border-radius:18px;
+  border-radius:14px;
   box-shadow:var(--shadow);
+}
+
+.hero img{
+  position:absolute;
+  inset:0;
+  z-index:-3;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center center;
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-2;
+  background:linear-gradient(
+    180deg,
+    rgba(9,23,39,.76) 0%,
+    rgba(12,29,47,.56) 29%,
+    rgba(12,29,47,.08) 53%,
+    rgba(12,29,47,.12) 65%,
+    rgba(9,23,39,.78) 100%
+  );
+  pointer-events:none;
 }
 
 .hero-content{
   position:relative;
-  overflow:hidden;
-  padding:35px 12px 30px;
-  margin-bottom:6px;
-  background:linear-gradient(
-    160deg,#243e59 0%,
-    #182c43 45%,
-    #102033 100%
-  );
-  border:1px solid var(--gold);
-  border-radius:12px 12px 7px 7px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  min-height:780px;
+  padding:35px 15px 36px;
   text-align:center;
   color:#fff;
 }
 
-.hero-content::before{
-  content:"";
-  position:absolute;
-  inset:6px;
-  border:1px solid rgba(185,154,96,.35);
-  border-radius:7px;
-  pointer-events:none;
+.hero-en{
+  display:block;
+  margin:0 0 12px;
+  color:#f1dba9;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:4px;
+  line-height:1.5;
+  text-shadow:0 2px 5px rgba(0,0,0,.7);
 }
 
 .hero-content h1{
-  position:relative;
-  margin:0 0 23px;
+  margin:0 0 20px;
   color:#fff;
-  font-size:clamp(34px,9vw,58px);
+  font-size:clamp(32px,8.8vw,56px);
   font-weight:900;
   line-height:1.35;
   letter-spacing:-.065em;
-  text-shadow:0 2px 5px rgba(0,0,0,.25);
+  white-space:nowrap;
+  text-shadow:0 3px 9px rgba(0,0,0,.85);
 }
 
 .hero-content h1 strong{
@@ -195,41 +246,51 @@ main{
 }
 
 .hero-regions{
-  position:relative;
   margin:0 auto;
   color:#fff;
-  font-size:clamp(14px,4.2vw,24px);
+  font-size:clamp(13px,4vw,22px);
   font-weight:800;
   line-height:1.95;
   letter-spacing:-.045em;
+  text-shadow:0 2px 6px rgba(0,0,0,.95);
 }
 
 .hero-regions span{
   display:block;
+  white-space:nowrap;
+}
+
+.hero-bottom{
+  width:100%;
+  margin-top:auto;
+  padding-top:160px;
 }
 
 .hero-divider{
-  width:65%;
+  width:48%;
   height:1px;
-  margin:20px auto;
+  margin:0 auto 18px;
   background:linear-gradient(
-    90deg,transparent,
-    #b99a60,transparent
+    90deg,
+    transparent,
+    #e4c786,
+    transparent
   );
 }
 
 .hero-keywords{
-  position:relative;
   margin:0;
   color:#fff;
-  font-size:clamp(23px,6.4vw,38px);
+  font-size:clamp(23px,6.3vw,37px);
   font-weight:900;
   line-height:1.55;
   letter-spacing:-.055em;
+  text-shadow:0 3px 8px rgba(0,0,0,.85);
 }
 
 .hero-keywords span{
   display:block;
+  white-space:nowrap;
 }
 
 .hero-keywords strong{
@@ -237,22 +298,26 @@ main{
 }
 
 .hero-official{
-  position:relative;
-  margin:12px 0 0;
+  margin:10px 0 0;
   color:#fff;
-  font-size:clamp(20px,5.8vw,32px);
+  font-size:clamp(17px,4.8vw,26px);
   font-weight:800;
   line-height:1.5;
   letter-spacing:-.035em;
+  text-shadow:0 2px 6px rgba(0,0,0,.85);
 }
 
-.hero img{
-  width:100%;
-  height:auto;
-  border-radius:7px 7px 12px 12px;
+.hero-note{
+  position:absolute;
+  right:10px;
+  bottom:7px;
+  color:rgba(255,255,255,.9);
+  font-size:9px;
+  line-height:1.3;
+  text-shadow:0 1px 4px #000;
 }
 
-/* 기존 무료견적 버튼 */
+/* 신규 무료견적 버튼 */
 
 .quote-area{
   max-width:650px;
@@ -270,16 +335,14 @@ main{
   justify-content:center;
   gap:12px;
   width:100%;
-  min-height:64px;
+  min-height:66px;
   padding:15px 20px;
-  background:linear-gradient(
-    135deg,var(--navy),var(--navy-dark)
-  );
-  border:1px solid var(--gold);
+  background:#fee500;
+  border:1px solid #e4cd00;
   border-radius:10px;
-  color:#fff;
-  font-size:21px;
-  font-weight:800;
+  color:#30271c;
+  font-size:23px;
+  font-weight:900;
   letter-spacing:-.7px;
   white-space:nowrap;
   box-shadow:0 4px 12px rgba(24,44,67,.13);
@@ -287,7 +350,7 @@ main{
 }
 
 .quote-button:hover{
-  background:#243e59;
+  background:#f5d900;
 }
 
 .quote-button:active{
@@ -295,8 +358,8 @@ main{
 }
 
 .quote-button svg{
-  width:25px;
-  height:25px;
+  width:30px;
+  height:30px;
   flex-shrink:0;
 }
 
@@ -306,6 +369,8 @@ main{
   font-size:12px;
   text-align:center;
 }
+
+/* 기존 본문 디자인 유지 */
 
 .section{
   position:relative;
@@ -742,10 +807,16 @@ footer{
   letter-spacing:.5px;
 }
 
+/* 모바일 반응형 디자인 */
+
 @media(max-width:700px){
 
   .service-grid{
     grid-template-columns:1fr;
+  }
+
+  .hero-content{
+    min-height:clamp(530px,120vw,780px);
   }
 
   .section{
@@ -776,42 +847,51 @@ footer{
     padding-top:12px;
   }
 
+  .top-brand{
+    margin-bottom:9px;
+    padding:15px 8px;
+  }
+
   .hero{
-    padding:5px;
-    border-radius:14px;
+    border-radius:12px;
   }
 
   .hero-content{
-    padding:29px 8px 25px;
-    margin-bottom:5px;
-    border-radius:9px 9px 5px 5px;
+    min-height:clamp(470px,137vw,650px);
+    padding:27px 9px 30px;
+  }
+
+  .hero-en{
+    font-size:11px;
+    letter-spacing:3px;
+    margin-bottom:9px;
   }
 
   .hero-content h1{
-    font-size:clamp(31px,9.5vw,46px);
-    margin-bottom:18px;
+    font-size:clamp(30px,9.5vw,44px);
+    margin-bottom:17px;
   }
 
   .hero-regions{
-    font-size:clamp(13px,4.3vw,20px);
+    font-size:clamp(12px,4vw,18px);
     line-height:1.95;
   }
 
+  .hero-bottom{
+    padding-top:100px;
+  }
+
   .hero-divider{
-    margin:17px auto;
+    margin-bottom:13px;
   }
 
   .hero-keywords{
-    font-size:clamp(22px,6.6vw,31px);
+    font-size:clamp(21px,6.4vw,30px);
   }
 
   .hero-official{
-    font-size:clamp(19px,5.8vw,28px);
-    margin-top:10px;
-  }
-
-  .hero img{
-    border-radius:5px 5px 9px 9px;
+    font-size:clamp(17px,5vw,24px);
+    margin-top:8px;
   }
 
   .quote-area{
@@ -820,8 +900,13 @@ footer{
   }
 
   .quote-button{
-    min-height:61px;
-    font-size:20px;
+    min-height:64px;
+    font-size:22px;
+  }
+
+  .quote-button svg{
+    width:27px;
+    height:27px;
   }
 
   .section{
@@ -909,11 +994,11 @@ footer{
 @media(max-width:340px){
 
   .hero-content{
-    padding:25px 7px 23px;
+    padding:25px 7px 28px;
   }
 
   .hero-content h1{
-    font-size:30px;
+    font-size:29px;
   }
 
   .hero-regions{
@@ -921,11 +1006,11 @@ footer{
   }
 
   .hero-keywords{
-    font-size:22px;
+    font-size:21px;
   }
 
   .hero-official{
-    font-size:19px;
+    font-size:17px;
   }
 
   .sns-grid{
@@ -971,15 +1056,37 @@ footer{
     transition:none !important;
   }
 }
+
 </style>
 </head>
 <body>
 
 <main class="wrap">
 
+  <!-- 상단 센터명 -->
+
+  <div class="top-brand">
+
+    <span>통합중고센터</span>
+
+  </div>
+
+
+  <!-- 메인 공식 홈페이지 이미지 -->
+
   <header class="hero">
 
+    <img
+      src="https://tonghap-used-center.github.io/file_00000000b82c8209b7e3cf5774403212.png"
+      alt="통합중고센터 카페장비 주방기기 중고가전 전문 취급 안내"
+      fetchpriority="high"
+      decoding="async">
+
     <div class="hero-content">
+
+      <span class="hero-en">
+        EVER KOREA
+      </span>
 
       <h1>통합<strong>중고</strong>센터</h1>
 
@@ -994,31 +1101,35 @@ footer{
 
       </div>
 
-      <div class="hero-divider"
-           aria-hidden="true"></div>
+      <div class="hero-bottom">
 
-      <p class="hero-keywords">
+        <div class="hero-divider"
+             aria-hidden="true"></div>
 
-        <span>카페폐업 · 식당폐업</span>
+        <p class="hero-keywords">
 
-        <span><strong>중고가전매입</strong></span>
+          <span>카페폐업 · 식당폐업</span>
 
-      </p>
+          <span><strong>중고가전매입</strong></span>
 
-      <p class="hero-official">
-        공식홈페이지
-      </p>
+        </p>
+
+        <p class="hero-official">
+          공식홈페이지
+        </p>
+
+      </div>
 
     </div>
 
-    <img
-      src="https://tonghap-used-center.github.io/file_000000007bb4820bbb8f2d389e91eb49.png"
-      alt="통합중고센터 카페장비 주방기기 중고가전 전문 취급 안내"
-      fetchpriority="high"
-      decoding="async">
+    <span class="hero-note">
+      AI 제작 참고 이미지
+    </span>
 
   </header>
 
+
+  <!-- 무료견적 보기 -->
 
   <div class="quote-area">
 
@@ -1026,29 +1137,36 @@ footer{
        href="https://tonghap-used-center.github.io/tonghap-center/"
        aria-label="통합중고센터 무료 사진견적 홈페이지 바로가기">
 
-      <svg viewBox="0 0 24 24"
-           fill="#FEE500"
-           aria-hidden="true">
+      <svg
+        viewBox="0 0 48 48"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.7"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true">
 
-        <path d="M12 2C5.9 2 1 5.8 1 10.5c0 3 2 5.7 5 7.2l-1 4c-.1.4.3.6.6.4l4.8-3.2c.5.1 1 .1 1.6.1 6.1 0 11-3.8 11-8.5S18.1 2 12 2z"/>
+        <rect x="9" y="5"
+              width="30" height="38" rx="4"/>
 
-        <circle cx="7.5" cy="10.5" r="1.2" fill="#392020"/>
+        <path d="M16 5V3h16v7H16z"/>
 
-        <circle cx="12" cy="10.5" r="1.2" fill="#392020"/>
+        <path d="M16 18h16M16 25h16M16 32h9"/>
 
-        <circle cx="16.5" cy="10.5" r="1.2" fill="#392020"/>
+        <path d="m29 34 4 4 8-10"/>
 
       </svg>
 
       무료견적 보기
 
-      <svg viewBox="0 0 24 24"
-           fill="none"
-           stroke="currentColor"
-           stroke-width="1.8"
-           stroke-linecap="round"
-           stroke-linejoin="round"
-           aria-hidden="true">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true">
 
         <path d="M5 12h14M13 6l6 6-6 6"/>
 
@@ -1063,12 +1181,15 @@ footer{
   </div>
 
 
+  <!-- 기존 공식 인사말 유지 -->
+
   <section class="section about"
            aria-labelledby="about-title">
 
     <div class="about-inner">
 
       <div class="section-heading">
+
         <span class="eyebrow">ABOUT US</span>
 
         <h2 id="about-title">
@@ -1077,6 +1198,7 @@ footer{
         </h2>
 
         <hr class="gold-rule">
+
       </div>
 
       <p class="greeting">
@@ -1132,13 +1254,17 @@ footer{
       </p>
 
     </div>
+
   </section>
 
+
+  <!-- 기존 전문 취급 분야 유지 -->
 
   <section class="section"
            aria-labelledby="service-title">
 
     <div class="section-heading">
+
       <span class="eyebrow">OUR SERVICES</span>
 
       <h2 id="service-title">
@@ -1152,6 +1278,7 @@ footer{
         품목별 특성을 고려하여 전문적인 매입 상담을
         안내해 드립니다.
       </p>
+
     </div>
 
 
@@ -1178,11 +1305,13 @@ footer{
         </p>
 
         <div class="item-list">
+
           에스프레소 커피머신 · 원두그라인더<br>
           제빙기 · 블렌더 · 온수기<br>
           냉장쇼케이스 · 테이블냉장고<br>
           데크오븐 · 반죽기 · 도우컨디셔너<br>
           베이커리 및 디저트 주변기기
+
         </div>
 
       </article>
@@ -1209,11 +1338,13 @@ footer{
         </p>
 
         <div class="item-list">
+
           45박스 · 30박스 업소용냉장고<br>
           냉동고 · 반찬바트냉장고<br>
           냉장냉동 테이블냉장고<br>
           튀김기 · 가스레인지 · 식기세척기<br>
           작업대 · 싱크대 · 업소용 주방기구
+
         </div>
 
       </article>
@@ -1240,11 +1371,13 @@ footer{
         </p>
 
         <div class="item-list">
+
           삼성 · LG 냉장고<br>
           양문형냉장고 · 김치냉장고<br>
           드럼세탁기 · 일반세탁기<br>
           의류건조기 · 에어컨<br>
           TV 및 주요 생활가전
+
         </div>
 
       </article>
@@ -1252,15 +1385,19 @@ footer{
     </div>
 
     <div class="notice">
+
       매입 가능 여부와 견적은 제품의 제조 연월,
       작동 상태, 관리 상태 및 현장 조건에 따라
       달라질 수 있습니다.
       정확한 상담을 위해 제품 사진과 모델명을
       함께 준비해 주시면 도움이 됩니다.
+
     </div>
 
   </section>
 
+
+  <!-- 기존 기업 운영 원칙 유지 -->
 
   <section class="section"
            aria-labelledby="value-title">
@@ -1346,6 +1483,8 @@ footer{
 
   </section>
 
+
+  <!-- 기존 매입 상담 진행 절차 유지 -->
 
   <section class="section"
            aria-labelledby="process-title">
@@ -1435,14 +1574,16 @@ footer{
     </div>
 
     <div class="notice">
+
       후드와 덕트, 가스설비, 전기배선 등은
       일반 중고장비 매입과 별도로
       철거 범위 및 안전조치가 필요한지
       사전에 확인해야 합니다.
+
     </div>
 
   </section>
-
+    <!-- 기존 지역별 전문 매입 안내 -->
 
   <section class="section"
            aria-labelledby="region-title">
@@ -1633,6 +1774,8 @@ footer{
   </section>
 
 
+  <!-- 기존 분야별 전문센터 안내 -->
+
   <section class="section"
            aria-labelledby="center-title">
 
@@ -1720,6 +1863,7 @@ footer{
   </section>
 
 
+  <!-- 기존 FAQ 유지 -->
 
   <section class="section"
            aria-labelledby="faq-title">
@@ -1864,6 +2008,8 @@ footer{
   </section>
 
 
+  <!-- 기존 소상공인 지원사업 안내 -->
+
   <section class="section"
            aria-labelledby="support-title">
 
@@ -1913,6 +2059,8 @@ footer{
 
   </section>
 
+
+  <!-- 기존 공식 SNS 디자인 유지 -->
 
   <section class="section"
            aria-labelledby="sns-title">
@@ -2062,6 +2210,8 @@ footer{
   </section>
 
 
+  <!-- 기존 마무리 인사 유지 -->
+
   <section class="section about"
            aria-labelledby="closing-title">
 
@@ -2110,6 +2260,8 @@ footer{
 
 </main>
 
+
+<!-- 기존 하단 기업정보 유지 -->
 
 <footer class="wrap">
 
@@ -2179,4 +2331,4 @@ footer{
 </footer>
 
 </body>
-</html>
+  </html>
